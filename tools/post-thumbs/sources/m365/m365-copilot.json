@@ -1,0 +1,10 @@
+{
+  "key": "m365/m365-copilot",
+  "id": "d5e922ed-6c22-4ab5-bda8-74590b32508f",
+  "title": "M365와 Copilot 이해하기",
+  "postUpdatedAt": "2026-12-09T05:16:50.861Z",
+  "contentHash": "sha256:391ef1b4b3f00bdd5cddfe0eb7bd07df1820ac336adc046fbe1478c27b945862",
+  "origin": "ai",
+  "excerpt": "테넌트·그룹 권한 구조를 익히고 Copilot이 내 권한 안에서만 답하는 것을 확인합니다.",
+  "generatedAt": "2026-12-09T05:30:14.216Z"
+}
