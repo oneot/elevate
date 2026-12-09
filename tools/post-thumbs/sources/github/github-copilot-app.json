@@ -1,0 +1,13 @@
+{
+  "key": "github/github-copilot-app",
+  "id": "fb908e41-277f-4c9b-8286-889aff135408",
+  "title": "GitHub Copilot App으로 학교 축제 페이지 만들기",
+  "postUpdatedAt": "2026-12-09T01:38:43.880Z",
+  "contentHash": "sha256:b8b49b91585749560d4ee1283c2739400a45c8467c4c9a15687c0417b03b7cb7",
+  "origin": "ai",
+  "mascots": [
+    "ducky-front"
+  ],
+  "excerpt": "축제 홈 화면을 만들고 /issue-fix로 이슈를 해결해 리뷰 에이전트와 Pages로 배포합니다.",
+  "generatedAt": "2026-12-09T01:51:44.782Z"
+}
